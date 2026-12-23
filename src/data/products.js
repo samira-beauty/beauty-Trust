@@ -443,7 +443,7 @@ export const products = [
     subcategory: 'concealer',
     price: 539000,
     oldPrice: 579000,
-    images: ['Trust Concealer Peach Beige/69097-1789651628.webp', 'Trust Concealer Peach Beige/93836-1789651628.webp', 'Trust Concealer Peach Beige/69613-1789651628.webp'],
+    images: ['Trust Concealer Peach Beige/22053-1789651227.webp', 'Trust Concealer Peach Beige/23281-1789651227.webp', 'Trust Concealer Peach Beige/67808-1789651227.webp'],
     shortDescription: 'کانسیلر پیچ بژ',
     description: 'کانسیلر تراست پیچ بژ برای پوشاندن لک‌ها و تیرگی پوست.',
     features: ['پوشش دهی بالا', 'رنگ پیچ بژ', 'ماندگاری طولانی'],
